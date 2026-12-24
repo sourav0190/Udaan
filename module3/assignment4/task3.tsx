@@ -1,4 +1,4 @@
-// Name: Sourav | Module 3 Assignment 4 - Task 3: Chat page wired to the streaming route
+// Name: Prachi | Module 3 Assignment 4 - Task 3: Chat page wired to the streaming route
 // Provider & Model: Connects only to server route /api/task2 (never calls a model from the browser).
 // SDK hooks & classes used: useChat (from "@ai-sdk/react"), DefaultChatTransport (from "ai/ui"), useState.
 

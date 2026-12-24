@@ -1,4 +1,4 @@
-# Name: Sourav | Module 3 Assignment 3 - Task 4: A complete chat app with memory
+# Name: Prachi | Module 3 Assignment 3 - Task 4: A complete chat app with memory
 # Provider/Model: Ollama (codellama:latest) via secrets.toml, with streaming fake fallback.
 # Widgets & functions: st.title, st.sidebar, st.button, st.chat_message, st.chat_input,
 # st.write_stream, st.markdown, st.error, st.session_state, st.secrets, st.rerun.

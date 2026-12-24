@@ -1,4 +1,4 @@
-// Name: Sourav | Program 3 - The service counter menu
+// Name: Prachi | Program 3 - The service counter menu
 
 const serviceCode = "REP";
 const paymentMode = "UPI";

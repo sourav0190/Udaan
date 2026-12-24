@@ -1,4 +1,4 @@
-// Name: Sourav | Program 10 - Searching inside the message
+// Name: Prachi | Program 10 - Searching inside the message
 
 const sms = "Recharge of Rs 239 on Airtel 9876543210 is successful. Validity 28 days. Recharge again before 24 Aug.";
 const email = "rohit.verma@gmail.com";

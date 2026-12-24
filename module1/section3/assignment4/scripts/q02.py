@@ -1,4 +1,4 @@
-# Name: Sourav | Question 2 - The menu and the bill
+# Name: Prachi | Question 2 - The menu and the bill
 
 
 def calculate_bill(order, menu):

@@ -1,4 +1,4 @@
-# Name: Sourav | Question 2 - Reading one raw sensor line
+# Name: Prachi | Question 2 - Reading one raw sensor line
 
 
 def parse_line(line):

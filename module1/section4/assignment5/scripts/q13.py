@@ -1,4 +1,4 @@
-# Name: Sourav | Question 13 - Turning a machine into an object
+# Name: Prachi | Question 13 - Turning a machine into an object
 
 
 class Machine:

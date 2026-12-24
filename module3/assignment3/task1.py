@@ -1,4 +1,4 @@
-# Name: Sourav | Module 3 Assignment 3 - Task 1: Make a value survive across clicks
+# Name: Prachi | Module 3 Assignment 3 - Task 1: Make a value survive across clicks
 # Provider/Model: No LLM call required for this task (Streamlit state management only).
 # Widgets & functions: st.title, st.metric, st.write, st.columns, st.button, st.session_state.
 

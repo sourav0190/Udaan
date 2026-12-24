@@ -1,4 +1,4 @@
-# Name: Sourav | Question 15 (File 2) - PlantPulse runner script
+# Name: Prachi | Question 15 (File 2) - PlantPulse runner script
 
 import os
 

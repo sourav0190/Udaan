@@ -1,4 +1,4 @@
-# Name: Sourav | Question 7 - One order function for every kind of order
+# Name: Prachi | Question 7 - One order function for every kind of order
 
 
 def place_order(customer, *items, **options):

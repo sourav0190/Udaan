@@ -1,4 +1,4 @@
-// Name: Sourav | Program 11 - Cutting a string into pieces
+// Name: Prachi | Program 11 - Cutting a string into pieces
 
 const invoiceId = "SMP-2026-07-000472-KB";
 const phone = "9876543210";

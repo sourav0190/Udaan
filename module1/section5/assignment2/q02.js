@@ -1,4 +1,4 @@
-// Name: Sourav | Program 2 - Deciding what to charge
+// Name: Prachi | Program 2 - Deciding what to charge
 
 const billAmount = 1450;
 const isRegular = true;

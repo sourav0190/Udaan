@@ -1,4 +1,4 @@
-# Name: Sourav | Question 15 (File 2) - Using your own module from another file
+# Name: Prachi | Question 15 (File 2) - Using your own module from another file
 
 import billing_utils
 from billing_utils import grand_total, GST_RATE

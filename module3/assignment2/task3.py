@@ -1,4 +1,4 @@
-# Name: Sourav | Module 3 Assignment 2 - Task 3: Carry the conversation yourself
+# Name: Prachi | Module 3 Assignment 2 - Task 3: Carry the conversation yourself
 # Provider: Ollama (local OpenAI-compatible HTTP API with SSE streaming)
 # Model: codellama:latest
 

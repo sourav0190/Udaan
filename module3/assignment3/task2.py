@@ -1,4 +1,4 @@
-# Name: Sourav | Module 3 Assignment 3 - Task 2: Build a settings panel with widgets and layout
+# Name: Prachi | Module 3 Assignment 3 - Task 2: Build a settings panel with widgets and layout
 # Provider/Model: No LLM call required (displays selectable models including codellama:latest).
 # Widgets & functions: st.title, st.sidebar, st.selectbox, st.slider, st.toggle,
 # st.number_input, st.columns, st.metric, st.warning, st.success, st.info.

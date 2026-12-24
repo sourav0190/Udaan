@@ -1,4 +1,4 @@
-// Name: Sourav | Module 3 Assignment 4 - Task 5: Chat page handling busy, error/retry, and stop states
+// Name: Prachi | Module 3 Assignment 4 - Task 5: Chat page handling busy, error/retry, and stop states
 // Provider & Model: Connects only to server route /api/task2 (never calls a model from the browser).
 // SDK hooks & classes used: useChat (with status, error, stop, regenerate), DefaultChatTransport, useState.
 

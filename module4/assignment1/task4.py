@@ -1,4 +1,4 @@
-# Name: Sourav | Module 4 Assignment 1 - Task 4: Search the store for a question
+# Name: Prachi | Module 4 Assignment 1 - Task 4: Search the store for a question
 # Main classes/functions: FAISS.load_local, similarity_search_with_score,
 # OllamaLocalEmbeddings (reused from Task 2 logic; auto-rebuilds index if missing).
 

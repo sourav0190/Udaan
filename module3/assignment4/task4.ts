@@ -1,4 +1,4 @@
-// Name: Sourav | Module 3 Assignment 4 - Task 4: Server route returning validated structured data
+// Name: Prachi | Module 3 Assignment 4 - Task 4: Server route returning validated structured data
 // Provider & Model: OpenAI (gpt-4o-mini) via @ai-sdk/openai (stub fallback when no API key is set).
 // SDK functions used: generateObject, NoObjectGeneratedError (from "ai"), z (from "zod"), openai.
 

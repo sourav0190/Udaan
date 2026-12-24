@@ -1,4 +1,4 @@
-// Name: Sourav | Program 12 - Fixing and rewriting text
+// Name: Prachi | Program 12 - Fixing and rewriting text
 
 const template = "Dear NAME, your recharge of Rs AMOUNT on OPERATOR is done. Thank you, NAME.";
 const messyPlan = "smart  239  monthly  pack";

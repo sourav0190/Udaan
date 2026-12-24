@@ -1,4 +1,4 @@
-# Name: Sourav | Question 8 - The rider leaderboard
+# Name: Prachi | Question 8 - The rider leaderboard
 
 from functools import reduce
 

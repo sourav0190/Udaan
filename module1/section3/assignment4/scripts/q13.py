@@ -1,4 +1,4 @@
-# Name: Sourav | Question 13 - Month end numbers in five lines instead of fifty
+# Name: Prachi | Question 13 - Month end numbers in five lines instead of fifty
 
 from collections import Counter, defaultdict, deque, namedtuple
 

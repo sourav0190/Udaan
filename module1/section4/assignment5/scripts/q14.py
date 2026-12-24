@@ -1,4 +1,4 @@
-# Name: Sourav | Question 14 - Different machines, one common interface
+# Name: Prachi | Question 14 - Different machines, one common interface
 
 
 class Machine:

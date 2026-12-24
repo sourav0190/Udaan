@@ -1,4 +1,4 @@
-// Name: Sourav | Program 9 - Cleaning up what the customer typed
+// Name: Prachi | Program 9 - Cleaning up what the customer typed
 
 const typedName = "  rOHIT   vERMA  ";
 const typedCity = "karol bagh";

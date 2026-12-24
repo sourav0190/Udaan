@@ -1,4 +1,4 @@
-// Name: Sourav | Program 8 - Looking inside a string
+// Name: Prachi | Program 8 - Looking inside a string
 
 const customer = "Rohit Verma";
 const plan = "Smart 239";

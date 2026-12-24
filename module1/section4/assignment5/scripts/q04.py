@@ -1,4 +1,4 @@
-# Name: Sourav | Question 4 - The specification sheet
+# Name: Prachi | Question 4 - The specification sheet
 
 
 def describe(spec):

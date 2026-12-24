@@ -1,4 +1,4 @@
-# Name: Sourav | Question 7 - The alarm logic
+# Name: Prachi | Question 7 - The alarm logic
 
 STREAM = [68.4, 70.1, 76.5, 77.2, 74.0, 69.8, 91.5, 92.0, 88.4, 70.2, 67.9]
 

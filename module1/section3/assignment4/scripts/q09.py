@@ -1,4 +1,4 @@
-# Name: Sourav | Question 9 - Combos that contain other combos
+# Name: Prachi | Question 9 - Combos that contain other combos
 
 lookups = 0
 

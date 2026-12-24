@@ -1,6 +1,6 @@
 """Billing utility constants and helper functions for Annapurna Tiffin Service."""
 
-# Name: Sourav | Question 15 (File 1) - Reusable billing module
+# Name: Prachi | Question 15 (File 1) - Reusable billing module
 
 GST_RATE = 5
 DELIVERY_FEE = 30

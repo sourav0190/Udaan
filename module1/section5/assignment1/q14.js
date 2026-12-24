@@ -1,4 +1,4 @@
-// Name: Sourav | Program 14 - Quotes, slashes and line breaks
+// Name: Prachi | Program 14 - Quotes, slashes and line breaks
 
 const single = 'Sharma Mobile Point';
 const double = "Sharma Mobile Point";

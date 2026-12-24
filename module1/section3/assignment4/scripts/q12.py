@@ -1,4 +1,4 @@
-# Name: Sourav | Question 12 - Was the food actually on time?
+# Name: Prachi | Question 12 - Was the food actually on time?
 
 from datetime import datetime, timedelta
 

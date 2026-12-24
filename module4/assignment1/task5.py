@@ -1,4 +1,4 @@
-# Name: Sourav | Module 4 Assignment 1 - Task 5: Answer the question from retrieved chunks
+# Name: Prachi | Module 4 Assignment 1 - Task 5: Answer the question from retrieved chunks
 # Main classes/functions: FAISS.load_local, as_retriever, OllamaLocalEmbeddings,
 # requests.post (Ollama /api/chat), answer_question().
 

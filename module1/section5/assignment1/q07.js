@@ -1,4 +1,4 @@
-// Name: Sourav | Program 7 - The receipt, written with template literals
+// Name: Prachi | Program 7 - The receipt, written with template literals
 
 const shopName = "Sharma Mobile Point";
 const customerName = "Rohit Verma";

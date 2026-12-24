@@ -1,4 +1,4 @@
-# Name: Sourav | Question 6 - The pricing rules, written once
+# Name: Prachi | Question 6 - The pricing rules, written once
 
 
 def apply_discount(amount, percent=10, max_discount=150):

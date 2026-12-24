@@ -1,4 +1,4 @@
-// Name: Sourav | Program 9 - Scope, closures and functions passed as arguments
+// Name: Prachi | Program 9 - Scope, closures and functions passed as arguments
 
 const SHOP = "Sharma Mobile Point"; // global, visible everywhere
 const prices = [99, 149, 449];

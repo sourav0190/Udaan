@@ -1,4 +1,4 @@
-# Name: Sourav | Question 11 - Simulating a day, then reading the ratings
+# Name: Prachi | Question 11 - Simulating a day, then reading the ratings
 
 import random
 import statistics

@@ -1,4 +1,4 @@
-// Name: Sourav | Program 1 - Opening the shop for the day
+// Name: Prachi | Program 1 - Opening the shop for the day
 
 const SHOP = "Sharma Mobile Point";
 const GST_PERCENT = 18;

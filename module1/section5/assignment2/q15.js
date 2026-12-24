@@ -1,4 +1,4 @@
-// Name: Sourav | Program 15 - The day book
+// Name: Prachi | Program 15 - The day book
 
 const RAW_SALES = [
   "REC-0001|rohit verma|Recharge|239|1|PAID|2026-07-27T10:05:00",

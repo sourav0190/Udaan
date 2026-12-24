@@ -1,4 +1,4 @@
-// Name: Sourav | Program 12 - Dates and JSON
+// Name: Prachi | Program 12 - Dates and JSON
 
 // A fixed date, so the output is the same every time this is run
 const billedAt = new Date("2026-07-27T11:20:00");

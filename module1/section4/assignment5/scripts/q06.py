@@ -1,4 +1,4 @@
-# Name: Sourav | Question 6 - Fault codes across the three shifts
+# Name: Prachi | Question 6 - Fault codes across the three shifts
 
 morning = {"E12", "E07", "E31", "E12", "E45"}  # duplicates disappear on their own
 evening = {"E07", "E31", "E88"}

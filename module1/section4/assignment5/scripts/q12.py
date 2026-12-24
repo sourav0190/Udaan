@@ -1,4 +1,4 @@
-# Name: Sourav | Question 12 - Keeping a permanent shift log
+# Name: Prachi | Question 12 - Keeping a permanent shift log
 
 import csv
 import json

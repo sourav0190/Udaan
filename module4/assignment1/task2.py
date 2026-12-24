@@ -1,4 +1,4 @@
-# Name: Sourav | Module 4 Assignment 1 - Task 2: Turn chunks into vectors and store them
+# Name: Prachi | Module 4 Assignment 1 - Task 2: Turn chunks into vectors and store them
 # Main classes/functions: TextLoader, RecursiveCharacterTextSplitter, Embeddings (custom Ollama
 # wrapper calling local /api/embed), FAISS.from_documents, save_local, FAISS.load_local.
 

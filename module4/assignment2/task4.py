@@ -1,4 +1,4 @@
-# Name: Sourav | Module 4 Assignment 2 - Task 4: Score your own pipeline and route failures
+# Name: Prachi | Module 4 Assignment 2 - Task 4: Score your own pipeline and route failures
 # Generator: Loaded from Task 3's eval_dataset.json (pipeline is NOT re-run)
 # Judge model: Ollama codellama:latest (LLM-as-a-judge)
 

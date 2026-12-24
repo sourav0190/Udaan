@@ -1,4 +1,4 @@
-# Name: Sourav | Module 3 Assignment 2 - Task 1: Make one call and account for everything
+# Name: Prachi | Module 3 Assignment 2 - Task 1: Make one call and account for everything
 # Provider: Ollama (local OpenAI-compatible HTTP API)
 # Model(s): codellama:latest (primary local model; second comparison profile uses the same local
 #           codellama:latest weights with a tighter token budget/temp since only one model is installed)

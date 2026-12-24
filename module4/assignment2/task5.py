@@ -1,4 +1,4 @@
-# Name: Sourav | Module 4 Assignment 2 - Task 5: Change one setting (k) and prove whether it helped
+# Name: Prachi | Module 4 Assignment 2 - Task 5: Change one setting (k) and prove whether it helped
 # Generator: Ollama codellama:latest | Embedding model: Ollama all-minilm (local)
 # Judge model: Ollama codellama:latest (LLM-as-a-judge)
 

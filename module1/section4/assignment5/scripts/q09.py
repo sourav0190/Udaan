@@ -1,4 +1,4 @@
-# Name: Sourav | Question 9 - Costing an assembly inside an assembly
+# Name: Prachi | Question 9 - Costing an assembly inside an assembly
 
 from functools import reduce
 

@@ -1,4 +1,4 @@
-# Name: Sourav | Module 4 Assignment 2 - Task 1: Show where word-overlap scoring breaks
+# Name: Prachi | Module 4 Assignment 2 - Task 1: Show where word-overlap scoring breaks
 # Generator: N/A (evaluation comparison only) | Embedding model: Ollama all-minilm (local)
 # Judge model: N/A (deterministic overlap + cosine similarity over all-minilm vectors)
 

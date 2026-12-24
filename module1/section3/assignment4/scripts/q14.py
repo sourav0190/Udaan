@@ -1,4 +1,4 @@
-# Name: Sourav | Question 14 - Sending the daily report to the accountant
+# Name: Prachi | Question 14 - Sending the daily report to the accountant
 
 import json
 import os.path

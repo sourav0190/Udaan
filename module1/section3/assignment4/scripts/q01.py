@@ -1,4 +1,4 @@
-# Name: Sourav | Question 1 - Cleaning up the customer register
+# Name: Prachi | Question 1 - Cleaning up the customer register
 
 
 def clean_name(raw_name):

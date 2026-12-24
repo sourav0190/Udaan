@@ -1,4 +1,4 @@
-// Name: Sourav | Program 14 - Working with objects
+// Name: Prachi | Program 14 - Working with objects
 
 const sale = {
   invoice: "SMP-2026-07-000472-KB",

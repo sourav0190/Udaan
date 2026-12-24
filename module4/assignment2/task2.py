@@ -1,4 +1,4 @@
-# Name: Sourav | Module 4 Assignment 2 - Task 2: Build a broken dataset and catch each fault
+# Name: Prachi | Module 4 Assignment 2 - Task 2: Build a broken dataset and catch each fault
 # Generator: Hand-crafted planted-fault evaluation set (no generator call)
 # Judge model: Ollama codellama:latest (LLM-as-a-judge) + all-minilm embeddings
 

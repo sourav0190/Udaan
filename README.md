@@ -1,6 +1,6 @@
 # Udaan
 
-**Author:** Sourav
+**Author:** Prachi
 
 Coursework organized by **Module → Section → Assignment**.
 
@@ -19,3 +19,13 @@ Coursework organized by **Module → Section → Assignment**.
 - **`module4/`** — RAG & Vector Search
   - `assignment1/` — Document Loading, Chunking, FAISS & Grounded QA
   - `assignment2/` — Evaluating RAG Systems (Metrics, Dataset, Routing & `k` Sweep)
+| Assignment | File to Upload | Notes |
+| --- | --- | --- |
+| Module 1, Section 5 — JS Assignment 1 | section5_assignment1.zip | Screenshot: single `.zip` (15 `.js` files) |
+| Module 1, Section 5 — JS Assignment 2 | section5_assignment2.zip | Screenshot: single `.zip` (15 `.js` files) |
+| Module 3 — Assignment 1 | module3_assignment1.zip | Screenshot: single `.zip` (all 5 task files) |
+| Module 3 — Assignment 2 | module3_assignment2.zip | Single `.zip` (portal screenshot attached nahi tha; packaged with `task1`–`task5` + outputs) |
+| Module 3 — Assignment 3 | module3_assignment3.zip | Single `.zip` (portal screenshot attached nahi tha; packaged with `task1`–`task5`) |
+| Module 3 — Assignment 4 | module3_assignment4.zip | Single `.zip` (portal screenshot attached nahi tha; packaged with `task1`–`task5`) |
+| Module 4 — Assignment 1 | module4_assignment1.zip | Screenshot: single `.zip` (`task1.py`–`task5.py`) |
+| Module 4 — Assignment 2 | module4_assignment2.zip | Single `.zip` (portal screenshot attached nahi tha; packaged with `task1`–`task5` + results) |

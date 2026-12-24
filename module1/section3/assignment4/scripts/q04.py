@@ -1,4 +1,4 @@
-# Name: Sourav | Question 4 - Comparing the two branches
+# Name: Prachi | Question 4 - Comparing the two branches
 
 
 def show_set(label, items):

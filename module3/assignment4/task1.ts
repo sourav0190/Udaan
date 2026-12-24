@@ -1,4 +1,4 @@
-// Name: Sourav | Module 3 Assignment 4 - Task 1: Server route returning one complete answer
+// Name: Prachi | Module 3 Assignment 4 - Task 1: Server route returning one complete answer
 // Provider & Model: OpenAI (gpt-4o-mini) via @ai-sdk/openai (single-line swap; stub fallback if key absent).
 // SDK functions used: generateText (from "ai"), openai (from "@ai-sdk/openai").
 

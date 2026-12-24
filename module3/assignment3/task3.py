@@ -1,4 +1,4 @@
-# Name: Sourav | Module 3 Assignment 3 - Task 3: A single-question AI app that fails safely
+# Name: Prachi | Module 3 Assignment 3 - Task 3: A single-question AI app that fails safely
 # Provider/Model: Ollama (codellama:latest) via secrets.toml, with fixed-response fake fallback.
 # Widgets & functions: st.title, st.text_area, st.slider, st.checkbox, st.button,
 # st.spinner, st.write, st.caption, st.error, st.warning, st.secrets, requests.post.

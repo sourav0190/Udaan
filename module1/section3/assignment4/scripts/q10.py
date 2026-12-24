@@ -1,4 +1,4 @@
-# Name: Sourav | Question 10 - Cartons, distance and delivery fee
+# Name: Prachi | Question 10 - Cartons, distance and delivery fee
 
 import math
 

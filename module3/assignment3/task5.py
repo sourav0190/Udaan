@@ -1,4 +1,4 @@
-# Name: Sourav | Module 3 Assignment 3 - Task 5: Cache expensive work and hold shared state
+# Name: Prachi | Module 3 Assignment 3 - Task 5: Cache expensive work and hold shared state
 # Provider/Model: No LLM call required (Streamlit caching & state management).
 # Widgets & functions: st.title, st.subheader, st.number_input, st.button, st.metric,
 # st.write, st.info, st.chat_input, st.cache_data, st.cache_resource, st.session_state.

@@ -1,4 +1,4 @@
-# Name: Sourav | Module 4 Assignment 1 - Task 3: Compare three ways to measure closeness
+# Name: Prachi | Module 4 Assignment 1 - Task 3: Compare three ways to measure closeness
 # Main classes/functions: numpy.array, numpy.dot, numpy.linalg.norm,
 # cosine_similarity, dot_product, euclidean_distance.
 

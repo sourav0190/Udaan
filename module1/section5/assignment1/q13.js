@@ -1,4 +1,4 @@
-// Name: Sourav | Program 13 - Breaking a line apart and putting it back
+// Name: Prachi | Program 13 - Breaking a line apart and putting it back
 
 const record = "Rohit Verma|9876543210|Airtel|239|28 days";
 const csvLine = "Screen Guard,99,2";

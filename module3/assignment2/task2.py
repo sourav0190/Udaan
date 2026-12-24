@@ -1,4 +1,4 @@
-# Name: Sourav | Module 3 Assignment 2 - Task 2: Chart the effect of generation settings
+# Name: Prachi | Module 3 Assignment 2 - Task 2: Chart the effect of generation settings
 # Provider: Ollama (local OpenAI-compatible HTTP API)
 # Model: codellama:latest
 

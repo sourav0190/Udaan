@@ -1,4 +1,4 @@
-// Name: Sourav | Program 6 - The weekly sales grid
+// Name: Prachi | Program 6 - The weekly sales grid
 
 const days = ["Mon", "Tue", "Wed"];
 const counters = ["Recharge", "Repair", "Accessories"];

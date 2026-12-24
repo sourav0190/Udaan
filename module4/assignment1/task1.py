@@ -1,4 +1,4 @@
-# Name: Sourav | Module 4 Assignment 1 - Task 1: Load a document and cut it into chunks
+# Name: Prachi | Module 4 Assignment 1 - Task 1: Load a document and cut it into chunks
 # Main classes/functions: TextLoader (langchain_community.document_loaders),
 # RecursiveCharacterTextSplitter (langchain_text_splitters).
 

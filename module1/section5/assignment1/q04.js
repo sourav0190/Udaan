@@ -1,4 +1,4 @@
-// Name: Sourav | Program 4 - The bill arithmetic
+// Name: Prachi | Program 4 - The bill arithmetic
 
 const screenGuard = 99;
 const backCover = 149;

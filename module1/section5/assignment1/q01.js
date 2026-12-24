@@ -1,4 +1,4 @@
-// Name: Sourav | Program 1 - The first script for the shop
+// Name: Prachi | Program 1 - The first script for the shop
 
 const SHOP_NAME = "Sharma Mobile Point";
 const CITY = "Karol Bagh, Delhi";

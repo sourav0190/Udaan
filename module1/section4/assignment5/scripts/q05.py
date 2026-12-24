@@ -1,4 +1,4 @@
-# Name: Sourav | Question 5 - The machine registry
+# Name: Prachi | Question 5 - The machine registry
 
 
 def add_machine(reg, machine_id, operator, shift, parts=0, status="idle"):

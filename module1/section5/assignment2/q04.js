@@ -1,4 +1,4 @@
-// Name: Sourav | Program 4 - Counting through the day
+// Name: Prachi | Program 4 - Counting through the day
 
 const prices = [99, 149, 449, 239, 1200];
 const items = ["Screen Guard", "Back Cover", "Fast Charger", "Recharge", "Battery"];

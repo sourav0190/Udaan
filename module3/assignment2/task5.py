@@ -1,4 +1,4 @@
-# Name: Sourav | Module 3 Assignment 2 - Task 5: One call path, several backends, plan for failure
+# Name: Prachi | Module 3 Assignment 2 - Task 5: One call path, several backends, plan for failure
 # Provider: Ollama (local OpenAI-compatible HTTP API)
 # Model: codellama:latest
 

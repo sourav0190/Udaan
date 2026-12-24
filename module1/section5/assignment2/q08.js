@@ -1,4 +1,4 @@
-// Name: Sourav | Program 8 - Functions that bend to fit
+// Name: Prachi | Program 8 - Functions that bend to fit
 
 const cart = [99, 149, 449, 1200];
 const morning = [845, 1200];

@@ -1,4 +1,4 @@
-// Name: Sourav | Program 10 - Functions that call themselves
+// Name: Prachi | Program 10 - Functions that call themselves
 
 const PRICES = {
   "screen guard": 99,

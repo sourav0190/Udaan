@@ -1,4 +1,4 @@
-// Name: Sourav | Program 5 - Waiting, skipping and stopping
+// Name: Prachi | Program 5 - Waiting, skipping and stopping
 
 const queue = ["Rohit", "Meena", "CANCELLED", "Salim", "Anjali", "CANCELLED", "Farhan"];
 const DRAWER_LIMIT = 3000;

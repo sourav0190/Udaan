@@ -1,4 +1,4 @@
-# Name: Sourav | Module 3 Assignment 1 - Task 4: Turn messy text into validated, typed data
+# Name: Prachi | Module 3 Assignment 1 - Task 4: Turn messy text into validated, typed data
 
 from pydantic import BaseModel, Field, ValidationError
 

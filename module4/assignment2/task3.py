@@ -1,4 +1,4 @@
-# Name: Sourav | Module 4 Assignment 2 - Task 3: Build the RAG pipeline & generate eval_dataset.json
+# Name: Prachi | Module 4 Assignment 2 - Task 3: Build the RAG pipeline & generate eval_dataset.json
 # Generator: Ollama codellama:latest | Embedding model: Ollama all-minilm (local)
 # Judge model: N/A (this script builds the index and runs the live RAG pipeline)
 

@@ -1,4 +1,4 @@
-# Name: Sourav | Question 11 - Surviving a dirty sensor feed
+# Name: Prachi | Question 11 - Surviving a dirty sensor feed
 
 
 def parse_row(row):

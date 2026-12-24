@@ -1,4 +1,4 @@
-// Name: Sourav | Program 11 - Math and Number
+// Name: Prachi | Program 11 - Math and Number
 
 const payable = 1232.567;
 const distanceKm = 7.4;

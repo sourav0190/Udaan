@@ -1,4 +1,4 @@
-// Name: Sourav | Program 3 - Everything the form sends is text
+// Name: Prachi | Program 3 - Everything the form sends is text
 
 // These four came from the website form, so all of them are strings
 const formAmount = "239";

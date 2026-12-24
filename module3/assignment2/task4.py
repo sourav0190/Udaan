@@ -1,4 +1,4 @@
-# Name: Sourav | Module 3 Assignment 2 - Task 4: Meter every call the program makes
+# Name: Prachi | Module 3 Assignment 2 - Task 4: Meter every call the program makes
 # Provider: Ollama (local OpenAI-compatible HTTP API)
 # Model(s): codellama:latest (metered under two rate-card tiers to compare costs since
 #           only one model weight is installed locally)

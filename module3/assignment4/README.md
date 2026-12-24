@@ -1,6 +1,6 @@
 # Module 3 — Assignment 04 (TypeScript & Vercel AI SDK)
 
-**Name:** Sourav
+**Name:** Prachi
 
 ## Next.js App Router placement
 When dropping these five standalone deliverables into a Next.js App Router project:

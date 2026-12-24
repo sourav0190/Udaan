@@ -1,4 +1,4 @@
-# Name: Sourav | Question 8 - The shift performance calculator
+# Name: Prachi | Question 8 - The shift performance calculator
 
 
 def availability(planned_minutes, downtime_minutes):

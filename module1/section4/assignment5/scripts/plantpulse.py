@@ -1,6 +1,6 @@
 """PlantPulse core classes for machine monitoring, validation, and JSON persistence."""
 
-# Name: Sourav | Question 15 (File 1) - PlantPulse module
+# Name: Prachi | Question 15 (File 1) - PlantPulse module
 
 import json
 import os

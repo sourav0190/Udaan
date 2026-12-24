@@ -1,4 +1,4 @@
-# Name: Sourav | Question 3 - Last week's sales register
+# Name: Prachi | Question 3 - Last week's sales register
 
 
 def revenue(record):

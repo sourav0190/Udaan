@@ -1,4 +1,4 @@
-# Name: Sourav | Module 3 Assignment 1 - Task 2: Measure how text is split and priced
+# Name: Prachi | Module 3 Assignment 1 - Task 2: Measure how text is split and priced
 
 import tiktoken
 

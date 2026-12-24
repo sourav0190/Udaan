@@ -1,4 +1,4 @@
-// Name: Sourav | Program 2 - Every kind of value the shop deals with
+// Name: Prachi | Program 2 - Every kind of value the shop deals with
 
 const shopName = "Sharma Mobile Point";      // string
 const rechargeAmount = 239;                  // number

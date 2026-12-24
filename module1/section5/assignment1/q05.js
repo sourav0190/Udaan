@@ -1,4 +1,4 @@
-// Name: Sourav | Program 5 - Assignment shortcuts and comparisons
+// Name: Prachi | Program 5 - Assignment shortcuts and comparisons
 
 let runningTotal = 0;
 let note = "Bill";

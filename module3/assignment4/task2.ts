@@ -1,4 +1,4 @@
-// Name: Sourav | Module 3 Assignment 4 - Task 2: Streaming route with a system prompt
+// Name: Prachi | Module 3 Assignment 4 - Task 2: Streaming route with a system prompt
 // Provider & Model: OpenAI (gpt-4o-mini) via @ai-sdk/openai (stub stream fallback if key absent).
 // SDK functions used: streamText, convertToModelMessages, createUIMessageStream, createUIMessageStreamResponse, UIMessage.
 

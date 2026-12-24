@@ -1,4 +1,4 @@
-// Name: Sourav | Program 15 - The complete counter slip
+// Name: Prachi | Program 15 - The complete counter slip
 
 // ---- exactly what the website form sends, all of it text ----
 const formName = "   rohit   verma  ";

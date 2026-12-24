@@ -1,4 +1,4 @@
-# Name: Sourav | Question 1 - The machine ID card
+# Name: Prachi | Question 1 - The machine ID card
 
 import platform
 import sys

@@ -1,4 +1,4 @@
-# Name: Sourav | Question 3 - The shift readings
+# Name: Prachi | Question 3 - The shift readings
 
 
 def moving_average(values, window=3):

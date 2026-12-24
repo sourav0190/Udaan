@@ -1,4 +1,4 @@
-// Name: Sourav | Program 7 - The shop's own functions
+// Name: Prachi | Program 7 - The shop's own functions
 
 // Hoisting: function declarations are moved to the top of their scope before execution,
 // so addGst() can safely be called on the line BEFORE it is defined.

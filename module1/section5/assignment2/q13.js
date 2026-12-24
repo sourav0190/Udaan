@@ -1,4 +1,4 @@
-// Name: Sourav | Program 13 - The array toolbox
+// Name: Prachi | Program 13 - The array toolbox
 
 const sales = [
   { invoice: "REC-0001", customer: "Rohit", counter: "Recharge", amount: 239, paid: true },

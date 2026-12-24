@@ -1,4 +1,4 @@
-// Name: Sourav | Program 6 - Deciding who gets the offer
+// Name: Prachi | Program 6 - Deciding who gets the offer
 
 const billAmount = 1174;
 const isRegularCustomer = true;
