@@ -1,0 +1,31 @@
+{
+  "name": "Shakti Gears Pvt. Ltd.",
+  "machines": [
+    {
+      "machine_id": "CNC-01",
+      "model": "Jyoti DX200",
+      "safe_temp": 75.0,
+      "readings": [
+        68.4,
+        91.5
+      ]
+    },
+    {
+      "machine_id": "CNC-02",
+      "model": "Jyoti DX200",
+      "safe_temp": 75.0,
+      "readings": [
+        71.2,
+        76.8
+      ]
+    },
+    {
+      "machine_id": "PRESS-01",
+      "model": "Rajesh H60",
+      "safe_temp": 60.0,
+      "readings": [
+        55.1
+      ]
+    }
+  ]
+}

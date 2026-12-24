@@ -1,0 +1,16 @@
+=== METERED API CALLS ===
+[codellama-standard] est_in=  23 | reported_in=  40 | diff=+17 | out= 29 | time= 7.13s | cost=$0.023400
+[codellama-economy ] est_in=  23 | reported_in=  40 | diff=+17 | out= 29 | time= 6.18s | cost=$0.006350
+[codellama-standard] est_in=  25 | reported_in=  42 | diff=+17 | out= 70 | time=19.42s | cost=$0.048300
+[codellama-economy ] est_in=  25 | reported_in=  42 | diff=+17 | out= 70 | time=10.43s | cost=$0.012600
+[codellama-standard] est_in= 233 | reported_in= 279 | diff=+46 | out= 47 | time= 8.04s | cost=$0.070050
+[codellama-economy ] est_in= 233 | reported_in= 279 | diff=+46 | out= 47 | time= 9.19s | cost=$0.021000
+
+=== SUMMARY READ FROM usage_log.csv ===
+Total calls        : 6
+Total elapsed time : 60.39 s
+Total computed cost: $0.181700 USD
+
+Per-profile / model breakdown:
+  codellama-standard   calls=3 | in=361 | out=146 | time=34.59s | cost=$0.141750
+  codellama-economy    calls=3 | in=361 | out=146 | time=25.80s | cost=$0.039950

@@ -1,0 +1,6 @@
+ROW  LABEL                        FAITH  RELEV   PREC  RECALL  CHECK
+----------------------------------------------------------------------------------
+1    Clean baseline                0.30   0.80   0.50    0.50  FAIL (expected none, dropped ['faithfulness', 'context_precision', 'context_recall'])
+2    Hallucinated claim            0.70   0.50   0.50    0.90  FAIL (expected faithfulness, dropped ['answer_relevancy', 'context_precision'])
+3    Grounded but off-topic        0.70   0.00   0.80    0.50  FAIL (expected answer_relevancy, dropped ['answer_relevancy', 'context_recall'])
+4    Missing retrieval context     0.30   0.80   0.50    0.00  FAIL (expected context_recall, dropped ['faithfulness', 'context_precision', 'context_recall'])

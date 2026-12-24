@@ -1,0 +1,20 @@
+Reference: The model was trained using the Adam optimizer with a warmup schedule.
+
+CANDIDATE    BLEU_PREC  ROUGE_L_REC  COSINE_SIM
+-----------------------------------------------
+A               1.0000       1.0000      1.0000
+B               0.0000       0.0833      0.6596
+C               0.6355       0.7500      0.8686
+D               0.0000       0.0833      0.4065
+
+=== RANKINGS (BEST -> WORST) ===
+BLEU precision   : A > C > B > D
+ROUGE-L recall   : A > C > B > D
+Cosine similarity: A > C > B > D
+
+=== RANKING DISAGREEMENTS ===
+  - None (all three ranked A > C > B > D; even dense embeddings were fooled by single-word negation 'without').
+
+=== ASSERTION CHECK (PARAPHRASE B MUST BEAT WRONG C ON OVERLAP) ===
+ASSERTION TRIGGERED: OVERLAP FAILURE: Wrong candidate C (BLEU=0.6355, ROUGE-L=0.7500) outranked correct paraphrase B (BLEU=0.0000, ROUGE-L=0.0833)!
+Script continued past the triggered assertion cleanly.

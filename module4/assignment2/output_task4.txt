@@ -1,0 +1,29 @@
+Threshold: 0.70
+
+ROW    FAITH  RELEV   PREC  RECALL   MEAN  QUESTION
+------------------------------------------------------------------------------------------
+Q1      0.90   0.80   0.80    0.90   0.85  What replaces recurrence in the Transformer a
+Q2      0.80   0.80   0.80    0.80   0.80  How many stacked layers are in the encoder an
+Q3      0.80   0.50   0.70    0.80   0.70  Which optimizer and warmup schedule were used
+Q4      0.80   0.50   0.70    0.80   0.70  What regularisation techniques and values wer
+Q5      0.50   0.50   0.70    0.80   0.62  Compare the model dimension of multi-head att
+Q6      0.50   0.50   0.70    0.60   0.57  What GPU hardware and total training hours we
+------------------------------------------------------------------------------------------
+MEAN    0.72   0.60   0.73    0.78   0.71
+
+=== FLAGGED ROWS & STAGE VERDICTS ===
+  Q3: GENERATION FAULT (grounded, but missed the actual question) (faith=0.80, relev=0.50, prec=0.70, recall=0.80)
+  Q4: GENERATION FAULT (grounded, but missed the actual question) (faith=0.80, relev=0.50, prec=0.70, recall=0.80)
+  Q5: GENERATION FAULT (ungrounded / hallucinated claim) (faith=0.50, relev=0.50, prec=0.70, recall=0.80)
+  Q6: RETRIEVAL FAULT (missing required context for ground truth) (faith=0.50, relev=0.50, prec=0.70, recall=0.60)
+
+=== RANKED WORST -> BEST (COMBINED EQUAL-WEIGHT MEAN) ===
+  Q6  score=0.57  What GPU hardware and total training hours were used to trai
+  Q5  score=0.62  Compare the model dimension of multi-head attention with the
+  Q3  score=0.70  Which optimizer and warmup schedule were used during trainin
+  Q4  score=0.70  What regularisation techniques and values were combined?
+  Q2  score=0.80  How many stacked layers are in the encoder and decoder?
+  Q1  score=0.85  What replaces recurrence in the Transformer architecture?
+
+Evaluation wall-clock time: 72.90 s
+Total judge calls consumed: 24

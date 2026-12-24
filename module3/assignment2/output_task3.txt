@@ -1,0 +1,59 @@
+
+You> What is a Python list?
+Assistant> 
+A Python list is a collection of items that can be of any data type, and is defined using square brackets [].
+[Turn 1] sent_tokens=46 | received_tokens=26 | stored_msgs=3 (cap=13)
+
+You> How is a tuple different from a list?
+Assistant> A tuple is a collection of items that cannot be changed, while a list is a collection of items that can be changed.
+[Turn 2] sent_tokens=97 | received_tokens=26 | stored_msgs=5 (cap=13)
+
+You> Give a one-line example of a dict.
+Assistant> A dict is a collection of key-value pairs, where the keys are unique and immutable, and the values can be of any data type.
+[Turn 3] sent_tokens=151 | received_tokens=31 | stored_msgs=7 (cap=13)
+
+You> What does len() return?
+Assistant> The len() function returns the length of a string, list, tuple, or other sequence of items.
+[Turn 4] sent_tokens=205 | received_tokens=22 | stored_msgs=9 (cap=13)
+
+You> How do I add an item to a list?
+Assistant> You can add an item to a list using the append() method, like this: my_list.append(item).
+[Turn 5] sent_tokens=254 | received_tokens=28 | stored_msgs=11 (cap=13)
+
+You> What is a set used for?
+Assistant> A set is a collection of unique items, and is used for storing and manipulating data in a efficient and fast way.
+[Turn 6] sent_tokens=305 | received_tokens=27 | stored_msgs=13 (cap=13)
+
+You> Explain break in a loop in one sentence.
+Assistant> The break statement is used to exit a loop early, and is often used to stop the loop when a certain condition is met or when an error occurs.
+[Turn 7] sent_tokens=352 | received_tokens=33 | stored_msgs=13 (cap=13)
+
+You> What does continue do in a loop?
+Assistant> The continue statement is used to skip to the next iteration of a loop, and is often used to skip over certain items or to continue with the loop when a certain condition is not met.
+[Turn 8] sent_tokens=358 | received_tokens=40 | stored_msgs=13 (cap=13)
+
+You> Name one benefit of using functions.
+Assistant> One benefit of using functions is that they allow you to organize and reuse code, making your code more modular and easier to maintain.
+[Turn 9] sent_tokens=367 | received_tokens=30 | stored_msgs=13 (cap=13)
+
+You> /stats
+--- Stats --- turns=9 | stored_msgs=13 | total_sent_tokens=2135 | total_received_tokens=263
+
+You> /history
+--- Stored history (13 messages) ---
+  0: [system] You are a concise, helpful Python tutor. Reply in 1-2 short sentences.
+  1: [user] What does len() return?
+  2: [assistant] The len() function returns the length of a string, list, tuple, or other sequenc
+  3: [user] How do I add an item to a list?
+  4: [assistant] You can add an item to a list using the append() method, like this: my_list.appe
+  5: [user] What is a set used for?
+  6: [assistant] A set is a collection of unique items, and is used for storing and manipulating 
+  7: [user] Explain break in a loop in one sentence.
+  8: [assistant] The break statement is used to exit a loop early, and is often used to stop the 
+  9: [user] What does continue do in a loop?
+  10: [assistant] The continue statement is used to skip to the next iteration of a loop, and is o
+  11: [user] Name one benefit of using functions.
+  12: [assistant] One benefit of using functions is that they allow you to organize and reuse code
+
+You> /exit
+Exiting chat.

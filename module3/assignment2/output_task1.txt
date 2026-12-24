@@ -1,0 +1,19 @@
+=== Profile A (codellama:latest, temp=0.2, max=120) ===
+A token is a small piece of data that represents a user's identity or access level in a system. It is used to verify a user's identity and grant them access to certain resources or features.
+Input tokens : 52
+Output tokens: 44
+Total tokens : 96
+Elapsed time : 22.03 s
+
+=== Profile B (codellama:latest, temp=0.0, max=80) ===
+A token is a small piece of data that represents a user's identity or access level in a system. It is used to authenticate and authorize users, and can be used to restrict access to certain resources or features.
+Input tokens : 52
+Output tokens: 48
+Total tokens : 100
+Elapsed time : 7.89 s
+
+=== SIDE-BY-SIDE COMPARISON ===
+PROFILE                                            IN   OUT  TOTAL  TIME(s)
+---------------------------------------------------------------------------
+Profile A (codellama:latest, temp=0.2, max=120)    52    44     96    22.03
+Profile B (codellama:latest, temp=0.0, max=80)     52    48    100     7.89

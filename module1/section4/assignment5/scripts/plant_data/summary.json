@@ -1,0 +1,11 @@
+{
+  "date": "2026-07-27",
+  "shift": "morning",
+  "readings": 5,
+  "critical": 1,
+  "machines": [
+    "CNC-01",
+    "CNC-02",
+    "PRESS-01"
+  ]
+}

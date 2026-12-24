@@ -1,0 +1,7 @@
+timestamp,profile,model,est_input_tokens,input_tokens,output_tokens,elapsed_seconds,cost_usd
+2026-12-22T16:35:44,codellama-standard,codellama:latest,23,40,29,7.13,0.0234
+2026-12-22T16:35:50,codellama-economy,codellama:latest,23,40,29,6.18,0.00635
+2026-12-22T16:36:10,codellama-standard,codellama:latest,25,42,70,19.42,0.0483
+2026-12-22T16:36:20,codellama-economy,codellama:latest,25,42,70,10.43,0.0126
+2026-12-22T16:36:28,codellama-standard,codellama:latest,233,279,47,8.04,0.07005
+2026-12-22T16:36:37,codellama-economy,codellama:latest,233,279,47,9.19,0.021

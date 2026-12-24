@@ -1,0 +1,21 @@
+Running 6 questions through RAG pipeline (k=3)...
+
+Q1 [chunks=3] What replaces recurrence in the Transformer architecture?
+   -> Self-attention.
+
+Q2 [chunks=3] How many stacked layers are in the encoder and decoder?
+   -> The encoder and decoder each have six stacked layers.
+
+Q3 [chunks=3] Which optimizer and warmup schedule were used during training?
+   -> Adam optimizer with a warmup of four thousand steps.
+
+Q4 [chunks=3] What regularisation techniques and values were combined?
+   -> Regularisation combined residual dropout of 0.1 with label smoothing of 0.1.
+
+Q5 [chunks=3] Compare the model dimension of multi-head attention with the inner size of the feed-forward network.
+   -> The model dimension of multi-head attention is 512, while the inner size of the feed-forward network is 2048.
+
+Q6 [chunks=3] What GPU hardware and total training hours were used to train the Transformer?
+   -> The GPU hardware used to train the Transformer is not specified in the provided context. Additionally, the total training hours are not mentioned either. Therefore, the answer to the question is "Not stated in the corpus."
+
+Saved validated dataset (6 rows) to c:\Users\soura\Desktop\udaan\module4_assignment2\eval_dataset.json

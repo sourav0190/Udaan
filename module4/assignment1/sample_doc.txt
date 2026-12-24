@@ -1,0 +1,19 @@
+Sharma Mobile Point - Customer & Operations Handbook (2026)
+
+Section 1: Store Overview and Working Hours
+Sharma Mobile Point is located in Karol Bagh Market, New Delhi. The shop operates from Monday through Saturday, 10:00 AM to 8:30 PM, and remains closed on Sundays for weekly stock audits and equipment calibration. Customers may visit any of three service counters: Recharge, Repair, and Accessories.
+
+Section 2: Repair Warranty and Exclusions
+All screen replacement repairs carry a 90-day limited warranty covering manufacturing defects and touch-response faults on the installed display panel. Battery replacements carry a 180-day warranty covering premature capacity drop below 80 percent. Water damage, physical drops, cracked glass after handover, and unauthorized third-party opening void the warranty immediately. Customers must present the original printed or SMS invoice to claim any warranty repair.
+
+Section 3: Delivery Policy and Charges
+Home delivery is available within a 15-kilometer radius of Karol Bagh. Orders with a final bill of 1,000 INR or more qualify for free standard delivery. Orders below 1,000 INR carry a flat delivery fee of 30 INR within 3 kilometers, plus 8 INR for every completed extra kilometer beyond 3 kilometers. Same-day express delivery costs an additional 60 INR regardless of order value.
+
+Section 4: Returns, Exchanges, and Refunds
+Unopened accessories such as tempered glass, back covers, and fast chargers may be exchanged or returned within 7 calendar days of purchase with the original packaging intact. SIM cards and completed mobile recharges are non-refundable once activated on the telecom operator network. Approved refunds are processed within 3 business days to the original UPI or card payment method; cash bills above 500 INR are refunded via UPI transfer.
+
+Section 5: Billing, GST, and Loyalty Tiers
+All accessories and repair services attract 18 percent Goods and Services Tax (GST), itemized separately on every counter slip and SMS receipt. Customers spending 1,000 INR or more in a single bill receive Silver tier benefits (10 percent loyalty discount on the next accessory purchase). Customers spending 2,000 INR or more unlock Gold tier benefits (15 percent discount and priority repair turnaround within 24 hours). Orders below 1,000 INR remain in the Bronze tier.
+
+Section 6: Escalation and Support Response Times
+Unresolved repair complaints and billing discrepancies are logged in the daily register with a unique job ID. Standard inquiries receive a callback within 24 business hours. High-urgency issues affecting business phones or repeated failed logins after service are escalated directly to the shop manager, Vikas Sharma, with a target response window of 2 hours during working days.

@@ -1,0 +1,58 @@
+{
+  "question": [
+    "What replaces recurrence in the Transformer architecture?",
+    "How many stacked layers are in the encoder and decoder?",
+    "Which optimizer and warmup schedule were used during training?",
+    "What regularisation techniques and values were combined?",
+    "Compare the model dimension of multi-head attention with the inner size of the feed-forward network.",
+    "What GPU hardware and total training hours were used to train the Transformer?"
+  ],
+  "answer": [
+    "Self-attention.",
+    "The encoder and decoder each have six stacked layers.",
+    "Adam optimizer with a warmup of four thousand steps.",
+    "Regularisation combined residual dropout of 0.1 with label smoothing of 0.1.",
+    "The model dimension of multi-head attention is 512, while the inner size of the feed-forward network is 2048.",
+    "The GPU hardware used to train the Transformer is not specified in the provided context. Additionally, the total training hours are not mentioned either. Therefore, the answer to the question is \"Not stated in the corpus.\""
+  ],
+  "contexts": [
+    [
+      "The Transformer architecture replaces recurrence entirely with self-attention.\nThe encoder and the decoder are each built from six identical stacked layers.",
+      "Multi-head attention uses eight parallel heads with a model dimension of 512.\nTraining used the Adam optimizer with a warmup of four thousand steps.",
+      "Regularisation combined residual dropout of 0.1 with label smoothing of 0.1.\nEach layer contains a position-wise feed-forward network of inner size 2048."
+    ],
+    [
+      "The Transformer architecture replaces recurrence entirely with self-attention.\nThe encoder and the decoder are each built from six identical stacked layers.",
+      "Multi-head attention uses eight parallel heads with a model dimension of 512.\nTraining used the Adam optimizer with a warmup of four thousand steps.",
+      "Regularisation combined residual dropout of 0.1 with label smoothing of 0.1.\nEach layer contains a position-wise feed-forward network of inner size 2048."
+    ],
+    [
+      "Multi-head attention uses eight parallel heads with a model dimension of 512.\nTraining used the Adam optimizer with a warmup of four thousand steps.",
+      "The Transformer architecture replaces recurrence entirely with self-attention.\nThe encoder and the decoder are each built from six identical stacked layers.",
+      "Regularisation combined residual dropout of 0.1 with label smoothing of 0.1.\nEach layer contains a position-wise feed-forward network of inner size 2048."
+    ],
+    [
+      "Regularisation combined residual dropout of 0.1 with label smoothing of 0.1.\nEach layer contains a position-wise feed-forward network of inner size 2048.",
+      "Multi-head attention uses eight parallel heads with a model dimension of 512.\nTraining used the Adam optimizer with a warmup of four thousand steps.",
+      "The Transformer architecture replaces recurrence entirely with self-attention.\nThe encoder and the decoder are each built from six identical stacked layers."
+    ],
+    [
+      "Multi-head attention uses eight parallel heads with a model dimension of 512.\nTraining used the Adam optimizer with a warmup of four thousand steps.",
+      "The Transformer architecture replaces recurrence entirely with self-attention.\nThe encoder and the decoder are each built from six identical stacked layers.",
+      "Regularisation combined residual dropout of 0.1 with label smoothing of 0.1.\nEach layer contains a position-wise feed-forward network of inner size 2048."
+    ],
+    [
+      "The Transformer architecture replaces recurrence entirely with self-attention.\nThe encoder and the decoder are each built from six identical stacked layers.",
+      "Multi-head attention uses eight parallel heads with a model dimension of 512.\nTraining used the Adam optimizer with a warmup of four thousand steps.",
+      "Regularisation combined residual dropout of 0.1 with label smoothing of 0.1.\nEach layer contains a position-wise feed-forward network of inner size 2048."
+    ]
+  ],
+  "ground_truth": [
+    "Self-attention replaces recurrence entirely in the Transformer architecture.",
+    "Both the encoder and decoder are each built from six identical stacked layers.",
+    "Training used the Adam optimizer with a warmup of four thousand steps.",
+    "Residual dropout of 0.1 was combined with label smoothing of 0.1.",
+    "Multi-head attention has a model dimension of 512 (8 parallel heads), while the position-wise feed-forward network has an inner size of 2048.",
+    "Not stated in the corpus."
+  ]
+}

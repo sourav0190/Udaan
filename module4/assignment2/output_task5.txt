@@ -1,0 +1,15 @@
+=== CONTROLLED RETRIEVAL SWEEP (VARYING k) ===
+k     FAITH  RELEV   PREC  RECALL  AVG_CHARS  TIME(s)   MEAN
+------------------------------------------------------------
+1      0.45   0.60   0.62    0.60      152.8    118.1   0.57
+3      0.70   0.60   0.80    0.80      457.0    113.0   0.72
+5      0.70   0.60   0.78    0.80      457.0    114.2   0.72
+
+Winner: k=3 (mean=0.72, vs baseline k=1 mean=0.57)
+Deltas vs baseline:
+  faithfulness      : +0.25
+  answer_relevancy  : +0.00
+  context_precision : +0.18
+  context_recall    : +0.20
+
+Saved per-row sweep data (18 rows) to c:\Users\soura\Desktop\udaan\module4_assignment2\sweep_results.csv

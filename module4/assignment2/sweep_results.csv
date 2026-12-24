@@ -1,0 +1,19 @@
+k,q_idx,question,ctx_chars,faithfulness,answer_relevancy,context_precision,context_recall
+1,1,What replaces recurrence in the Transformer architecture?,156,0.5,0.8,0.9,0.9
+1,2,How many stacked layers are in the encoder and decoder?,156,0.5,0.8,0.5,0.5
+1,3,Which optimizer and warmup schedule were used during training?,148,0.5,0.5,0.5,0.5
+1,4,What regularisation techniques and values were combined?,153,0.5,0.5,0.5,0.5
+1,5,Compare the model dimension of multi-head attention with the inner size of the feed-forward network.,148,0.2,0.5,0.8,0.7
+1,6,What GPU hardware and total training hours were used to train the Transformer?,156,0.5,0.5,0.5,0.5
+3,1,What replaces recurrence in the Transformer architecture?,457,0.9,0.8,0.9,0.9
+3,2,How many stacked layers are in the encoder and decoder?,457,0.8,0.8,0.8,0.8
+3,3,Which optimizer and warmup schedule were used during training?,457,0.8,0.5,0.7,0.8
+3,4,What regularisation techniques and values were combined?,457,0.7,0.5,0.8,0.8
+3,5,Compare the model dimension of multi-head attention with the inner size of the feed-forward network.,457,0.5,0.5,0.8,0.8
+3,6,What GPU hardware and total training hours were used to train the Transformer?,457,0.5,0.5,0.8,0.7
+5,1,What replaces recurrence in the Transformer architecture?,457,0.9,0.8,0.9,0.9
+5,2,How many stacked layers are in the encoder and decoder?,457,0.8,0.8,0.8,0.8
+5,3,Which optimizer and warmup schedule were used during training?,457,0.8,0.5,0.7,0.8
+5,4,What regularisation techniques and values were combined?,457,0.7,0.5,0.8,0.8
+5,5,Compare the model dimension of multi-head attention with the inner size of the feed-forward network.,457,0.5,0.5,0.8,0.8
+5,6,What GPU hardware and total training hours were used to train the Transformer?,457,0.5,0.5,0.7,0.7

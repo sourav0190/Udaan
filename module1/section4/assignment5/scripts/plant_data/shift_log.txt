@@ -1,0 +1,7 @@
+SHIFT LOG 2026-07-27 morning
+09:15 CNC-01      68.4 OK
+09:20 CNC-02      71.2 OK
+09:25 PRESS-01    55.1 OK
+09:30 CNC-01      91.5 CRITICAL
+09:35 CNC-02      76.8 HIGH
+09:40 CNC-01 tripped, operator informed

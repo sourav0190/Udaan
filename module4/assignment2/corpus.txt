@@ -1,0 +1,6 @@
+The Transformer architecture replaces recurrence entirely with self-attention.
+The encoder and the decoder are each built from six identical stacked layers.
+Multi-head attention uses eight parallel heads with a model dimension of 512.
+Training used the Adam optimizer with a warmup of four thousand steps.
+Regularisation combined residual dropout of 0.1 with label smoothing of 0.1.
+Each layer contains a position-wise feed-forward network of inner size 2048.

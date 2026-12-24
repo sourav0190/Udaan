@@ -1,0 +1,16 @@
+=== RUN 1: FIRST BACKEND DELIBERATELY BROKEN (RETRY + FALLBACK) ===
+    [broken-primary] attempt 1/3 failed -> retryable: ConnectionError: unreachable or timed out
+    backing off for 0.58s before retry...
+    [broken-primary] attempt 2/3 failed -> retryable: ConnectionError: unreachable or timed out
+    backing off for 0.86s before retry...
+    [broken-primary] attempt 3/3 failed -> retryable: ConnectionError: unreachable or timed out
+  -> Backend 'broken-primary' exhausted, falling back to next backend...
+Answered by : ollama-primary (codellama:latest)
+Attempts    : 1 | Elapsed: 6.49 s
+Response    : Recursion is a programming concept where a function calls itself, either directly or indirectly, to solve a problem by breaking it down into smaller sub-problems until a solution is found.
+
+=== RUN 2: ALL WORKING BACKENDS COMPARISON TABLE ===
+BACKEND             MODEL                OUT_TOK  TIME(s)
+---------------------------------------------------------
+ollama-primary      codellama:latest          41     6.10
+ollama-secondary    codellama:latest          41     4.02
