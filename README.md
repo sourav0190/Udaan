@@ -1,6 +1,6 @@
 # Udaan
 
-**Author:** Prachi
+**Author:**
 
 Coursework organized by **Module → Section → Assignment**.
 
